@@ -1,0 +1,2 @@
+(library
+ (name pack_png_ocaml))

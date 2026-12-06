@@ -1,0 +1,3 @@
+(test
+ (name test_pack_png_ocaml)
+ (libraries pack_png_ocaml))
